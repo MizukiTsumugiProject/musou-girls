@@ -19,7 +19,7 @@ function render(){
  const requested=new URL(location.href).searchParams.get('room')||'all';
  const room=Object.hasOwn(titles,requested)?requested:'all';
  document.title=titles[room]+'｜無双がーるず';document.getElementById('title').textContent=titles[room];
- document.getElementById('description').textContent=room==='all'?'4人の写真と、みんなで残した思い出を集めました。':room==='special'?'特別な一枚を集めた展示室です。':names[room]+'が写っている写真を集めました。';
+ document.getElementById('description').textContent=room==='all'?'メンバーの写真と、みんなで残した思い出を集めました。':room==='special'?'特別な一枚を集めた展示室です。':names[room]+'が写っている写真を集めました。';
  document.querySelectorAll('[data-room]').forEach(a=>{if(a.dataset.room===room)a.setAttribute('aria-current','page');else a.removeAttribute('aria-current');});
  visible=photos.filter(p=>room==='all'||room==='special'&&p.special||p.people.includes(room));
  const grid=document.getElementById('photos');grid.replaceChildren();
