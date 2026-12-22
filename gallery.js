@@ -1,18 +1,15 @@
 'use strict';
-// Add future photos here, with the people who appear in each image.
-const names={mizuki:'美月',tsumugi:'紬',mio:'澪',reina:'レイナ'};
-const allPeople=Object.keys(names);
+const names={mizuki:'美月',tsumugi:'紬',mio:'澪',reina:'レイナ',baby:'ベイビー'};
+const originalGroup=['mizuki','tsumugi','mio','reina'];
+const additions=Array.isArray(window.MUSOU_GALLERY_ADDITIONS)?window.MUSOU_GALLERY_ADDITIONS:[];
 const photos=[
- {src:'ChatGPT 画像 2026年12月11日 08_28_00.png',title:'無双がーるずのカジノへようこそ',people:allPeople},
- {src:'profile-mizuki.webp',title:'美月のプロフィール',people:['mizuki']},
- {src:'profile-tsumugi.webp',title:'紬のプロフィール',people:['tsumugi']},
- {src:'profile-mio.webp',title:'澪のプロフィール',people:['mio']},
- {src:'profile-reina.webp',title:'レイナのプロフィール',people:['reina']},
- {src:'桜舞う夜のミュージアム散策.png',title:'桜舞う夜のミュージアム散策',people:allPeople,special:true},
+ ...additions,
+ {src:'ChatGPT 画像 2026年12月11日 08_28_00.png',title:'無双がーるずのカジノへようこそ',people:originalGroup},
+ {src:'桜舞う夜のミュージアム散策.png',title:'桜舞う夜のミュージアム散策',people:originalGroup,special:true},
  {src:'月夜の蝶園へ誘う三人の少女.png',title:'月夜の蝶園へ',people:['mizuki','tsumugi','mio']},
  {src:'HP用3人.png',title:'3人で残した思い出',people:['mizuki','tsumugi','mio']}
 ];
-const titles={all:'総合ギャラリー',...Object.fromEntries(allPeople.map(k=>[k,names[k]+'の部屋'])),special:'特別展示室'};
+const titles={all:'総合ギャラリー',...Object.fromEntries(Object.entries(names).map(([key,name])=>[key,name+'の部屋'])),special:'特別展示室'};
 let visible=[],currentIndex=0,lastLink=null;
 const viewer=document.getElementById('viewer');
 function render(){
@@ -28,12 +25,17 @@ function render(){
   const a=document.createElement('a');a.href=photo.src;a.setAttribute('aria-label',photo.title+'を拡大表示');
   const img=document.createElement('img');img.src=photo.src;img.alt=photo.title;img.loading='lazy';img.decoding='async';a.append(img);
   a.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();lastLink=a;currentIndex=index;showPhoto();viewer.showModal();};
-  const caption=document.createElement('figcaption');caption.textContent=photo.title;
-  const people=document.createElement('small');people.textContent=photo.people.map(k=>names[k]).join('・');caption.append(people);figure.append(a,caption);grid.append(figure);
+  figure.append(a);
+  if(photo.people.length){
+   const caption=document.createElement('figcaption');caption.textContent=photo.people.map(k=>names[k]).join('・');figure.append(caption);
+  }
+  grid.append(figure);
  }
- document.getElementById('count').textContent=visible.length+'枚の写真 · 写真を押すと大きく表示します';
+ document.getElementById('count').textContent=visible.length
+  ? visible.length+'枚の写真 · 写真を押すと大きく表示します'
+  : '写真は準備中です。';
 }
-function showPhoto(){const p=visible[currentIndex];document.getElementById('large-photo').src=p.src;document.getElementById('large-photo').alt=p.title;document.getElementById('photo-title').textContent=p.title;document.getElementById('original').href=p.src;}
+function showPhoto(){const p=visible[currentIndex];document.getElementById('large-photo').src=p.src;document.getElementById('large-photo').alt=p.title;document.getElementById('original').href=p.src;}
 function move(step){currentIndex=(currentIndex+step+visible.length)%visible.length;showPhoto();}
 document.querySelectorAll('[data-room]').forEach(a=>a.onclick=e=>{if(e.ctrlKey||e.metaKey||e.shiftKey||e.altKey)return;e.preventDefault();history.pushState(null,'',a.href);render();});
 document.getElementById('close').onclick=()=>viewer.close();viewer.addEventListener('close',()=>lastLink?.focus());

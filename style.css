@@ -138,3 +138,7 @@
     grid-template-columns: minmax(0, 1fr);
   }
 }
+
+.room-baby{border-top:3px solid #91e2bc}
+@media(min-width:801px){.museum-rooms{grid-template-columns:repeat(6,minmax(0,1fr))}}
+@media(max-width:800px){.museum-room:last-child{grid-column:auto}}

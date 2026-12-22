@@ -4,7 +4,7 @@
 <meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
 <title>思い出のギャラリー｜無双がーるず</title>
 <meta name="description" content="美月・紬・澪・レイナ・ベイビーの5人で活動する無双がーるずのギャラリー。メンバーの写真や制作の思い出を展示しています。">
-<link rel="stylesheet" href="gallery.css"><script src="gallery.js" defer></script>
+<link rel="stylesheet" href="gallery.css"><script src="gallery-additions.js" defer></script><script src="gallery.js" defer></script>
 </head>
 <body>
 <header><a class="brand" href="index.html">無双がーるず</a><a class="back" href="index.html#gallery">← ホームへ戻る</a></header>
@@ -16,12 +16,13 @@
 <a href="gallery.html?room=tsumugi" data-room="tsumugi"><span aria-hidden="true">🌙</span> 紬の部屋</a>
 <a href="gallery.html?room=mio" data-room="mio"><span aria-hidden="true">🌹</span> 澪の部屋</a>
 <a href="gallery.html?room=reina" data-room="reina"><svg class="fan" viewBox="0 0 40 40" aria-hidden="true"><path d="M8 34 11 5 17 5 14 28 27 8 32 12 17 31 36 22 39 28 8 37Z" fill="currentColor"/></svg> レイナの部屋</a>
+<a href="gallery.html?room=baby" data-room="baby"><span aria-hidden="true">⭐</span> ベイビーの部屋</a>
 <a href="gallery.html?room=special" data-room="special"><span aria-hidden="true">✨</span> 特別展示室</a>
 </nav>
 <p id="count" class="count" role="status" aria-live="polite"></p>
 <div id="photos" class="photos" aria-label="写真一覧"></div>
-<noscript><p>写真の一覧表示にはJavaScriptを有効にしてください。</p><p><a href="profile-mizuki.webp">美月</a> · <a href="profile-tsumugi.webp">紬</a> · <a href="profile-mio.webp">澪</a> · <a href="profile-reina.webp">レイナ</a></p></noscript>
+<noscript><p>写真の一覧表示にはJavaScriptを有効にしてください。</p></noscript>
 </main>
-<dialog id="viewer" aria-labelledby="photo-title"><div class="viewer-bar"><h2 id="photo-title"></h2><button id="close" aria-label="写真の拡大表示を閉じる">閉じる ×</button></div><img id="large-photo" alt=""><div class="viewer-bottom"><button id="previous" aria-label="前の写真">← 前へ</button><a id="original" target="_blank" rel="noopener">元の画像を開く ↗</a><button id="next" aria-label="次の写真">次へ →</button></div></dialog>
+<dialog id="viewer" aria-label="写真の拡大表示"><div class="viewer-bar"><button id="close" aria-label="写真の拡大表示を閉じる">閉じる ×</button></div><img id="large-photo" alt=""><div class="viewer-bottom"><button id="previous" aria-label="前の写真">← 前へ</button><a id="original" target="_blank" rel="noopener">元の画像を開く ↗</a><button id="next" aria-label="次の写真">次へ →</button></div></dialog>
 <footer><a href="index.html#gallery">← ギャラリーの入口へ</a><p>© 2026 無双がーるず</p></footer>
 </body></html>
