@@ -381,13 +381,5 @@ window.MUSOU_GALLERY_ADDITIONS = [
       "tsumugi"
     ],
     "special": false
-  },
-  {
-    "src": "gallery-images/photo_d9de6fc1cc474da59d3a24e59e6b8660.png",
-    "title": "夜の時計塔と冬服の笑顔",
-    "people": [
-      "tsumugi"
-    ],
-    "special": false
   }
 ];
