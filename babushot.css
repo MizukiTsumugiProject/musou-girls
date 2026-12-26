@@ -37,3 +37,28 @@
   color: #ded3ed;
   font-size: .93rem;
 }
+
+.babushot-details dt {
+  margin-top: 1rem;
+  font-weight: 700;
+}
+.babushot-details dd {
+  margin: .25rem 0 0;
+  overflow-wrap: anywhere;
+}
+.babushot-product-image {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .75rem;
+}
+.babushot-disclosure {
+  font-size: .9375rem;
+  line-height: 1.75;
+}
+.babushot-disclosure a,
+.babushot-disclosure-link {
+  color: #f4e9ff;
+  text-decoration: underline;
+  text-underline-offset: .25em;
+}
