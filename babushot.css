@@ -62,3 +62,90 @@
   text-decoration: underline;
   text-underline-offset: .25em;
 }
+
+.babushot-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr);
+  align-items: center;
+  gap: clamp(1rem, 4vw, 3rem);
+}
+.babushot-feature-tagline {
+  margin: .5rem 0;
+  font-size: clamp(1.25rem, 2.5vw, 2rem);
+  font-weight: 700;
+  line-height: 1.45;
+}
+.babushot-feature-art {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: .85rem;
+}
+.babushot-feature-actions {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .75rem 1rem;
+}
+.babushot-feature-actions a {
+  display: inline-flex;
+  align-items: center;
+  min-height: 44px;
+  padding: .5rem .9rem;
+  border-radius: .65rem;
+}
+.babushot-feature-more {
+  border: 1px solid #a290bc;
+  color: #f4e9ff;
+}
+@media (max-width: 740px) {
+  .babushot-feature {
+    grid-template-columns: minmax(0, 1fr);
+  }
+  .babushot-feature-art {
+    grid-row: 1;
+  }
+}
+
+.babushot-feature-announcement {
+  margin: 0 0 .4rem;
+  color: #fff4d0;
+  font-weight: 700;
+}
+.babushot-feature-logo img {
+  display: block;
+  width: min(100%, 27rem);
+  height: auto;
+}
+
+.babushot-highlights {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 14rem), 1fr));
+  gap: 1rem;
+  margin-top: 1rem;
+}
+.babushot-highlights figure {
+  margin: 0;
+  overflow: hidden;
+  border: 1px solid #655574;
+  border-radius: .8rem;
+  background: #18172b;
+}
+.babushot-highlights img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 16 / 9;
+  object-fit: cover;
+}
+.babushot-highlight-boss img {
+  object-fit: contain;
+  padding: .5rem;
+  background: #132941;
+}
+.babushot-highlights figcaption {
+  padding: .85rem;
+}
+.babushot-highlights figcaption span {
+  display: block;
+  margin-top: .35rem;
+}
