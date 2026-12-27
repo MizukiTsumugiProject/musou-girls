@@ -142,3 +142,19 @@
 .room-baby{border-top:3px solid #91e2bc}
 @media(min-width:801px){.museum-rooms{grid-template-columns:repeat(6,minmax(0,1fr))}}
 @media(max-width:800px){.museum-room:last-child{grid-column:auto}}
+
+.home .stream-strip-heading p,
+.home .stream-card p,
+.home .hero .lead,
+.home .section-lead,
+.home .activity-grid p {
+  color: #eee9fa;
+  font-size: clamp(1.0625rem, 1rem + .35vw, 1.25rem);
+  font-weight: 600;
+  line-height: 1.75;
+}
+
+.home .stream-follow {
+  min-height: 44px;
+  font-size: 1rem;
+}
