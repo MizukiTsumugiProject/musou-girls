@@ -187,3 +187,21 @@
   outline: 3px solid #fff4d0;
   outline-offset: 5px;
 }
+
+.babushot-feature-actions .babushot-trial-button::after {
+  content: none;
+}
+.babushot-feature-actions .babushot-feature-buy {
+  min-height: 52px;
+  border: 2px solid #b4f3eb;
+  background: #a1e8df;
+  color: #102b36;
+  font-weight: 800;
+}
+.babushot-feature-buy:hover {
+  background: #c7f9f2;
+}
+.babushot-feature-buy:focus-visible {
+  outline: 3px solid #fff4d0;
+  outline-offset: 5px;
+}
