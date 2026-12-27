@@ -177,9 +177,6 @@
   line-height: 1.35;
   box-shadow: 0 4px 0 #69477d;
 }
-.babushot-trial-button::after {
-  content: ' →' / '';
-}
 .babushot-trial-button:hover {
   filter: brightness(1.1);
 }
@@ -188,9 +185,6 @@
   outline-offset: 5px;
 }
 
-.babushot-feature-actions .babushot-trial-button::after {
-  content: none;
-}
 .babushot-feature-actions .babushot-feature-buy {
   min-height: 52px;
   border: 2px solid #b4f3eb;
