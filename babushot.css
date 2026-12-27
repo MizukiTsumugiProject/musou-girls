@@ -202,7 +202,7 @@
 
 .babushot-install-steps {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(min(100%, 24rem), 1fr));
+  grid-template-columns: minmax(0, 1fr);
   gap: 1rem;
   padding: 0;
   list-style: none;
