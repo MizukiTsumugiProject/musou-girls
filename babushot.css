@@ -214,3 +214,25 @@
   border: 1px solid #655574;
   border-radius: .75rem;
 }
+
+#support-chat summary { cursor: pointer; font-weight: 800; }
+.support-choices {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: .6rem;
+  margin: 1rem 0;
+}
+.support-choices button, .support-choices input {
+  min-height: 44px;
+  max-width: 100%;
+  padding: .4rem .65rem;
+  border: 1px solid #a290bc;
+  border-radius: .5rem;
+  background: #262239;
+  color: #fff;
+  font: inherit;
+}
+.support-choices button { cursor: pointer; }
+.support-choices input { flex: 1 1 12rem; min-width: 0; }
+#support-chat [role="log"] { overflow-wrap: anywhere; }

@@ -6,7 +6,7 @@
   <meta name="description" content="バブシュート（バブシ）は、ベイビーと空を駆ける回避シューティング。スマホやPCで無料試遊できます。">
   <title>バブシュート（バブシ）｜無双がーるず</title>
   <link rel="stylesheet" href="style.css?v=20261222-streams">
-  <link rel="stylesheet" href="babushot.css?v=iphone-screens-1">
+  <link rel="stylesheet" href="babushot.css?v=support-chat-1">
 </head>
 <body>
   <main class="babushot-page babushot-intro">
@@ -63,6 +63,22 @@
       </ol>
       <p class="babushot-note">アイコンを消したときは、購入済みの状態で開き直して同じ手順で追加できます。購入済みと表示されないときは、買い直す前に <a class="babushot-disclosure-link" href="https://babushot.happy-puppy-7420.chatgpt.site/recover">復旧コードを使う</a> を開いてください。</p>
     </section>
+    <section class="babushot-edition" aria-labelledby="support-title">
+      <h2 id="support-title">お問い合わせ</h2>
+      <details id="support-chat" hidden>
+        <summary>お問い合わせ前にチャットで質問する</summary>
+        <p>項目を選ぶか、質問を入力してください。復旧コードやカード番号は入力しないでください。</p>
+        <div class="support-choices"></div>
+        <form class="support-choices">
+          <label for="support-question">質問を入力</label>
+          <input id="support-question" maxlength="200" required>
+          <button type="submit">送る</button>
+        </form>
+        <div role="log" aria-label="質問と回答"></div>
+      </details>
+      <p id="support-email"><a class="babushot-disclosure-link" href="mailto:SC_system@outlook.com">メールでお問い合わせ</a></p>
+    </section>
+    <script src="support-chat.js" defer></script>
   <footer class="babushot-sales-footer"><a class="babushot-disclosure-link" href="babushot-commerce.html">特定商取引法に基づく表記</a></footer>
   </main>
 </body>
